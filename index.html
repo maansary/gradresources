@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhD Theses Archives - Interactive Presentation</title>
+    <meta name="description" content="A curated presentation of the top 10 free websites for downloading PhD theses and dissertations.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Dynamic Ambient Background -->
+    <div class="background-effects">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Presentation Navigation -->
+    <nav class="presentation-nav">
+        <div class="logo">EduArchive<span class="accent">.</span></div>
+        <div class="nav-controls">
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="slide-counter"><span id="current-slide" class="accent-text">1</span> <span class="dim">/ 11</span></div>
+        </div>
+    </nav>
+
+    <!-- Main Presentation Slider -->
+    <main class="slider-container" id="slider">
+        <!-- Slide 0: Title Slide -->
+        <section class="slide title-slide" id="slide-0">
+            <div class="content-wrapper glass-panel main-panel">
+                <div class="badge">
+                    <span class="badge-dot"></span>
+                    Curated Resources
+                </div>
+                <h1 class="gradient-text">Free Websites for Downloading PhD Theses</h1>
+                <p class="subtitle">An interactive guide to the best open-access repositories and digital libraries for academic researchers worldwide.</p>
+                
+                <div class="action-row">
+                    <button class="primary-btn" id="start-btn">
+                        <span class="btn-text">Begin Presentation</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="btn-icon" stroke="currentColor" stroke-width="2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                        <div class="btn-glow"></div>
+                    </button>
+                </div>
+                
+                <div class="scroll-indicator">
+                    <span class="dim">Scroll or use arrows</span>
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Slides 1-10 will be dynamically injected here by script.js -->
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
